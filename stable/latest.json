@@ -1,11 +1,11 @@
 {
-  "version": "0.1.11",
-  "notes": "The picture no longer drifts to low quality: the bitrate controller took every hiccup of the viewer for a slow network and never gave the bitrate back on a still screen (a LAN session had dropped to 640x400 at 0.15 Mbit/s). The viewer now reports when a frame arrives, separately from decoding it, and the quality comes back by itself on a clear link. Copied files can be pasted on the other computer: they did arrive before, but Explorer offered no Paste. Update both computers.",
-  "pub_date": "2026-11-18T04:24:37Z",
+  "version": "0.1.12",
+  "notes": "The picture now follows the host's display when it changes during a session. Before, when a Remote Desktop connection to the host ended (the desktop moves back to the real screen, with another size), the viewer kept getting the old picture size: the desktop small in a corner of a black picture, until it reconnected. Update the computer that is being controlled; viewers need no update.",
+  "pub_date": "2026-12-05T08:00:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS2FOWkd4N2FtQU4zSS9qTEEyS3BzN3VYTitNNU5QU092c1pmTXlLaHR3dFhRRVd0bHE0cUVGNjFYb2dsYlUxT1Q4cktUdDV3Vjl4ZTVhdkJsRnYxMGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTc1ODc1CWZpbGU6UmVtb3RlTGlua18wLjEuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMQorWXZNcGFMd29YUzB4alNyaFF1aWdPV2hwOXZwbVQvbjNTdjQvRWtXZnJ1dm1XU3Q3OTdqQjJxbzJJRDhiOWFkNlVIczlRdzI5WXN5eHdlODBNWTZCdz09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.11/RemoteLink_0.1.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1hpWStSZ3NpNmN5QlBrdGpPKzRDclFwWi91RG8zRVo4VVU0WjdidWJoQ2dJTksxQVdLWmxZM1RqbFFZMFh6NEZkYXp4ajE2alNpRHRhZ1lQR0JmMlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU3NjAzCWZpbGU6UmVtb3RlTGlua18wLjEuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMgpsVEkvR1pmZCtJZ0FDZEZGb3grUEJwblEwb0lVUXUvMkxpYUc2U1czVVUrN1VBM3JERjRoSWZnY3BDTHFDK2FGaVhzY3Z4M3dyQUtFelJmMmUrT0xBZz09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.12/RemoteLink_0.1.12_x64-setup.exe"
     }
   }
 }
