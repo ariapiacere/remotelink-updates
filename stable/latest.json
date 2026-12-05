@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "notes": "The picture now follows the host's display when it changes during a session. Before, when a Remote Desktop connection to the host ended (the desktop moves back to the real screen, with another size), the viewer kept getting the old picture size: the desktop small in a corner of a black picture, until it reconnected. Update the computer that is being controlled; viewers need no update.",
-  "pub_date": "2026-12-05T08:00:05Z",
+  "version": "0.1.13",
+  "notes": "Nicknames: give each device your own name (Home > Recent sessions > Name it, or the address book). The name is shown before the ID in recent sessions and in the session window, and on the computer being controlled for a device whose ID the server verified. It stays on your computer; the other device never sees it. Settings > Server now draws the server address and key as dots until you press Show.",
+  "pub_date": "2026-12-05T09:26:32Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1hpWStSZ3NpNmN5QlBrdGpPKzRDclFwWi91RG8zRVo4VVU0WjdidWJoQ2dJTksxQVdLWmxZM1RqbFFZMFh6NEZkYXp4ajE2alNpRHRhZ1lQR0JmMlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU3NjAzCWZpbGU6UmVtb3RlTGlua18wLjEuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMgpsVEkvR1pmZCtJZ0FDZEZGb3grUEJwblEwb0lVUXUvMkxpYUc2U1czVVUrN1VBM3JERjRoSWZnY3BDTHFDK2FGaVhzY3Z4M3dyQUtFelJmMmUrT0xBZz09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.12/RemoteLink_0.1.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1MzaGxRUllDQnpvNEEvT0VwTnVPSEFyeEZrZ05KUFJUQWU2MXJRaFdyaGZzWTRZS1U1ZjdzVmlpeTJ2RUpuT2Q4cndNbzhSc0hUZUdycjVVZ0VKeVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDYyNzkwCWZpbGU6UmVtb3RlTGlua18wLjEuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMwpZR3VzYXpPckE0ZmFTcE91SlhRb2xMUzA3cWlxVXk5KzN5Z3ROUmVaeno5TllCNDhRSHo1aW5zQUxxbC81cnhsa3FCVi94NDJrbXpBNFJoMlRjTFBCdz09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.13/RemoteLink_0.1.13_x64-setup.exe"
     }
   }
 }
