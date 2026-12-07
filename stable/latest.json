@@ -1,11 +1,11 @@
 {
-  "version": "0.1.13",
-  "notes": "Nicknames: give each device your own name (Home > Recent sessions > Name it, or the address book). The name is shown before the ID in recent sessions and in the session window, and on the computer being controlled for a device whose ID the server verified. It stays on your computer; the other device never sees it. Settings > Server now draws the server address and key as dots until you press Show.",
-  "pub_date": "2026-12-05T09:26:32Z",
+  "version": "0.1.14",
+  "notes": "Connection log: Activity > Connection shows when the link to the server, or a session you were viewing, dropped and came back, with a summary of the last 24 hours. It stays on your computer and is recorded while the app runs. Keyboard: a new installation sends characters (Aa) by default; a mode you saved in Settings stays. Fixed: session windows now use the view mode, keyboard mode and sound saved in Settings.",
+  "pub_date": "2026-12-07T16:26:56Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1MzaGxRUllDQnpvNEEvT0VwTnVPSEFyeEZrZ05KUFJUQWU2MXJRaFdyaGZzWTRZS1U1ZjdzVmlpeTJ2RUpuT2Q4cndNbzhSc0hUZUdycjVVZ0VKeVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDYyNzkwCWZpbGU6UmVtb3RlTGlua18wLjEuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMwpZR3VzYXpPckE0ZmFTcE91SlhRb2xMUzA3cWlxVXk5KzN5Z3ROUmVaeno5TllCNDhRSHo1aW5zQUxxbC81cnhsa3FCVi94NDJrbXpBNFJoMlRjTFBCdz09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.13/RemoteLink_0.1.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1ZRMXV1M2dnOUJ2UjA1UFNqUGFjTUg5bG1pRys2QkZPaTFPR2hQWC9kVDUyN0xVODl6dGh6VjZObUY2di9UbnZYRkM5TFVockU4clN0emFXQTR6bWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYwODE0CWZpbGU6UmVtb3RlTGlua18wLjEuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNApjYXhBZzB6ZVB0bVBFMEg2TG5rVEptVHZNSkMvSENWWDFJSDA3bW1qVXpaRUVpRDRKSHZIOFdJZTRPbHZhN3R6VnVIWXIvYjRhZk1JZ3hmRVg5ZjhCdz09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.14/RemoteLink_0.1.14_x64-setup.exe"
     }
   }
 }
