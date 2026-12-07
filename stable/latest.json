@@ -1,11 +1,11 @@
 {
-  "version": "0.1.14",
-  "notes": "Connection log: Activity > Connection shows when the link to the server, or a session you were viewing, dropped and came back, with a summary of the last 24 hours. It stays on your computer and is recorded while the app runs. Keyboard: a new installation sends characters (Aa) by default; a mode you saved in Settings stays. Fixed: session windows now use the view mode, keyboard mode and sound saved in Settings.",
-  "pub_date": "2026-12-07T16:26:56Z",
+  "version": "0.1.15",
+  "notes": "Security: wrong passwords for unattended access are now counted for the whole computer, not per connection, so reconnecting for every guess no longer avoids the 5-minute lockout. A saved password is sent only to the device and key that accepted it before; for a device you have not connected to yet, type the password once. The app refuses to connect when the server answers with another ID than the one asked for. Fixed: pressing a second mouse button while one is held (such as right-click to cancel a drag) now reaches the remote computer; a session that dropped comes back with the same permissions without asking again, and a declined request is not repeated; a picture that stayed frozen after a lost request for a full frame. Update both computers: the one being controlled needs it for the lockout and the reconnect fix.",
+  "pub_date": "2026-12-07T18:12:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1ZRMXV1M2dnOUJ2UjA1UFNqUGFjTUg5bG1pRys2QkZPaTFPR2hQWC9kVDUyN0xVODl6dGh6VjZObUY2di9UbnZYRkM5TFVockU4clN0emFXQTR6bWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYwODE0CWZpbGU6UmVtb3RlTGlua18wLjEuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNApjYXhBZzB6ZVB0bVBFMEg2TG5rVEptVHZNSkMvSENWWDFJSDA3bW1qVXpaRUVpRDRKSHZIOFdJZTRPbHZhN3R6VnVIWXIvYjRhZk1JZ3hmRVg5ZjhCdz09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.14/RemoteLink_0.1.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS2QySFd5MkFuUElGSkd3NlN2UTVGY3FRY09hRktta0Q2dyt1ZERGa0d4ekNvRGY0Yks5Y2Iyc3gxTWpVVUxIOHdtdkNCY0NyWlVaaWxIdElDVEY1M2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY3MTYyCWZpbGU6UmVtb3RlTGlua18wLjEuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNQpDRkgydFM1NmhhZ1plY0w4TVJBWnVlRktXbGNGNXE4Y1BxV2Y5SFZMSW1YYWJ3UzZxZmY4Wm9WN1lKT0xmSjNYNDJwQ256eXVqSEZGZmZwbWdJaEtBQT09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.15/RemoteLink_0.1.15_x64-setup.exe"
     }
   }
 }
