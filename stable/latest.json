@@ -1,11 +1,11 @@
 {
-  "version": "0.1.15",
-  "notes": "Security: wrong passwords for unattended access are now counted for the whole computer, not per connection, so reconnecting for every guess no longer avoids the 5-minute lockout. A saved password is sent only to the device and key that accepted it before; for a device you have not connected to yet, type the password once. The app refuses to connect when the server answers with another ID than the one asked for. Fixed: pressing a second mouse button while one is held (such as right-click to cancel a drag) now reaches the remote computer; a session that dropped comes back with the same permissions without asking again, and a declined request is not repeated; a picture that stayed frozen after a lost request for a full frame. Update both computers: the one being controlled needs it for the lockout and the reconnect fix.",
-  "pub_date": "2026-12-07T18:12:43Z",
+  "version": "0.1.16",
+  "notes": "Folders can now be copied and pasted through the clipboard, like files. A folder arrives whole or not at all: up to 10 000 files and folders and 2 GB per copy. While a folder is on the clipboard the other side can read what is inside it and nothing beside it. Empty folders arrive too, also in folder downloads of the file manager. Copying something new stops an older fetch that is still running. A notice says why a folder was not fetched, or that it is ready to paste when the fetch took a while. Update both computers: an older version on either side still skips folders.",
+  "pub_date": "2026-12-08T07:08:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS2QySFd5MkFuUElGSkd3NlN2UTVGY3FRY09hRktta0Q2dyt1ZERGa0d4ekNvRGY0Yks5Y2Iyc3gxTWpVVUxIOHdtdkNCY0NyWlVaaWxIdElDVEY1M2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY3MTYyCWZpbGU6UmVtb3RlTGlua18wLjEuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNQpDRkgydFM1NmhhZ1plY0w4TVJBWnVlRktXbGNGNXE4Y1BxV2Y5SFZMSW1YYWJ3UzZxZmY4Wm9WN1lKT0xmSjNYNDJwQ256eXVqSEZGZmZwbWdJaEtBQT09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.15/RemoteLink_0.1.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1g3YlFoRDN1b2ZjUS9rSXZSTU05VVUzL3phSmdlYWwxVEZ4MUxBa0EvUnU2enhMSHJpS1JnYUF2aGQ4WERqd1lDMTdKSVlHMkEyN0dJN2JXcVZBbmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEzNjkwCWZpbGU6UmVtb3RlTGlua18wLjEuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNgp1dmp3SzZkZEk0SkoxalZ1a25LUERiK3ArcHY4K0V5eGM0T1hVT2Njd3FPTytnQW9ZL3Q0Y3N3U1NDa0xPYVhWc205cFB0dnJxU29ldGU5NVovYUlDZz09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.16/RemoteLink_0.1.16_x64-setup.exe"
     }
   }
 }
