@@ -1,11 +1,11 @@
 {
-  "version": "0.1.16",
-  "notes": "Folders can now be copied and pasted through the clipboard, like files. A folder arrives whole or not at all: up to 10 000 files and folders and 2 GB per copy. While a folder is on the clipboard the other side can read what is inside it and nothing beside it. Empty folders arrive too, also in folder downloads of the file manager. Copying something new stops an older fetch that is still running. A notice says why a folder was not fetched, or that it is ready to paste when the fetch took a while. Update both computers: an older version on either side still skips folders.",
-  "pub_date": "2026-12-08T07:08:11Z",
+  "version": "0.1.17",
+  "notes": "A sharper picture, most of all on slow links. A still screen no longer uses the whole bitrate, and opening a window or scrolling no longer sends one very large frame that holds everything up: the new screen arrives a little coarse and is sharp a few frames later. On a slow link the picture now keeps its full size and gives up frames per second first, so small text stays readable. Measured at 1280x800 with the NVIDIA encoder on a 1.5 Mbit/s link: the largest delay went from 3.2 s to 0.33 s. Only the computer that is being controlled needs this update.",
+  "pub_date": "2026-12-08T14:56:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1g3YlFoRDN1b2ZjUS9rSXZSTU05VVUzL3phSmdlYWwxVEZ4MUxBa0EvUnU2enhMSHJpS1JnYUF2aGQ4WERqd1lDMTdKSVlHMkEyN0dJN2JXcVZBbmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEzNjkwCWZpbGU6UmVtb3RlTGlua18wLjEuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNgp1dmp3SzZkZEk0SkoxalZ1a25LUERiK3ArcHY4K0V5eGM0T1hVT2Njd3FPTytnQW9ZL3Q0Y3N3U1NDa0xPYVhWc205cFB0dnJxU29ldGU5NVovYUlDZz09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.16/RemoteLink_0.1.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS2ZZaGZUYS9EOVY5N3dIYWtVZjI2ZDFIVlJUWHI4KzBRQUh3TVFjdG9FcFZhVjhoczEzWHRpWlh1SndkOTJpOFNFQjJEekM2OVZDVmpvN3k2Ty9BZHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNzYyCWZpbGU6UmVtb3RlTGlua18wLjEuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNwpyZGJwV203SUFydFA5ODFSTGJJMThTUDM1RVRMOHlIeGRKVU1Dd3BFWGFicmlvTEtQYzFsclp4RHNYMlVzdTFKVFhuSm5MYkNxQzZVSTNpMS8yTDlEZz09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.17/RemoteLink_0.1.17_x64-setup.exe"
     }
   }
 }
