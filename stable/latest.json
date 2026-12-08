@@ -1,11 +1,11 @@
 {
-  "version": "0.1.17",
-  "notes": "A sharper picture, most of all on slow links. A still screen no longer uses the whole bitrate, and opening a window or scrolling no longer sends one very large frame that holds everything up: the new screen arrives a little coarse and is sharp a few frames later. On a slow link the picture now keeps its full size and gives up frames per second first, so small text stays readable. Measured at 1280x800 with the NVIDIA encoder on a 1.5 Mbit/s link: the largest delay went from 3.2 s to 0.33 s. Only the computer that is being controlled needs this update.",
-  "pub_date": "2026-12-08T14:56:04Z",
+  "version": "0.1.18",
+  "notes": "Large screens at full size. A screen up to 4096 pixels wide (3840x2160, 3440x1440) is now sent as it is when the computer has a hardware encoder; it used to arrive at half its size. The host needs far less time for each frame (colour conversion at 3840x2160: 30 ms down to 2 ms), and a slow link keeps more frames per second: 3840x2160 on 4 Mbit/s went from 10 to 30 frames per second in the measurements. The viewer draws the picture on the exact pixels of its screen, so text stays sharp on displays scaled by 125 or 150 %. Update both computers: the one being controlled for the larger picture and the frame rate, the one you control from for the sharper drawing.",
+  "pub_date": "2026-12-08T18:27:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS2ZZaGZUYS9EOVY5N3dIYWtVZjI2ZDFIVlJUWHI4KzBRQUh3TVFjdG9FcFZhVjhoczEzWHRpWlh1SndkOTJpOFNFQjJEekM2OVZDVmpvN3k2Ty9BZHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNzYyCWZpbGU6UmVtb3RlTGlua18wLjEuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNwpyZGJwV203SUFydFA5ODFSTGJJMThTUDM1RVRMOHlIeGRKVU1Dd3BFWGFicmlvTEtQYzFsclp4RHNYMlVzdTFKVFhuSm5MYkNxQzZVSTNpMS8yTDlEZz09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.17/RemoteLink_0.1.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS2MrMEhQOE00TWJwbHNsTmxJVXkxb2FPTzZ0SlFHRk5QZmxITmhObkJEbENONk5RUVVPTWJ1VCs5bzRUSXYzYUNkeE1kemFyTFArSG8xNll5bmNVYUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU0NDQyCWZpbGU6UmVtb3RlTGlua18wLjEuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xOAo1Wm9yMDcxR3ZWOFJnNk9LMVVBZHovUURxV0t0Q0tBK0pWNS95THlGYldQVUkwMlhqcHloMHRiTGd0Y0tNd3JRVDRCRE9uNUxTdjd2VlFoNXE1TUFDUT09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.18/RemoteLink_0.1.18_x64-setup.exe"
     }
   }
 }
