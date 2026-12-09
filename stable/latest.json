@@ -1,11 +1,11 @@
 {
-  "version": "0.1.18",
-  "notes": "Large screens at full size. A screen up to 4096 pixels wide (3840x2160, 3440x1440) is now sent as it is when the computer has a hardware encoder; it used to arrive at half its size. The host needs far less time for each frame (colour conversion at 3840x2160: 30 ms down to 2 ms), and a slow link keeps more frames per second: 3840x2160 on 4 Mbit/s went from 10 to 30 frames per second in the measurements. The viewer draws the picture on the exact pixels of its screen, so text stays sharp on displays scaled by 125 or 150 %. Update both computers: the one being controlled for the larger picture and the frame rate, the one you control from for the sharper drawing.",
-  "pub_date": "2026-12-08T18:27:23Z",
+  "version": "0.1.19",
+  "notes": "Safer sessions. Switching sides now asks the person at the other computer first: nothing opens until they accept, and only a viewer whose session was accepted can offer it. Chat between viewers stays among accepted sessions. Files copied through the clipboard: the 2 GB limit counts what really arrives, and a copied folder can no longer be read once the clipboard permission is withdrawn. A hardware encoder that failed is tried again after a while instead of leaving the session on software encoding. Keys and mouse buttons are let go at once when the session window loses the focus, also when it is minimised. The chat window on the controlled computer now shows every message, not only the first. Update both computers.",
+  "pub_date": "2026-12-09T09:24:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS2MrMEhQOE00TWJwbHNsTmxJVXkxb2FPTzZ0SlFHRk5QZmxITmhObkJEbENONk5RUVVPTWJ1VCs5bzRUSXYzYUNkeE1kemFyTFArSG8xNll5bmNVYUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU0NDQyCWZpbGU6UmVtb3RlTGlua18wLjEuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xOAo1Wm9yMDcxR3ZWOFJnNk9LMVVBZHovUURxV0t0Q0tBK0pWNS95THlGYldQVUkwMlhqcHloMHRiTGd0Y0tNd3JRVDRCRE9uNUxTdjd2VlFoNXE1TUFDUT09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.18/RemoteLink_0.1.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1dDZXNua3lvQ09mMDdEUVNLWDZNK2V4MmY0Umdod3FsK0RUT2JEcERwSlBDOFo5Q29qVU1lZkwrRkl0REtySnNVbUF3SjRJcFVUQmRNR2tsQUo0c0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA4MjY1CWZpbGU6UmVtb3RlTGlua18wLjEuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xOQpXdjZuTzg4V2plWVErOW1jWnpxZjRTNnhoMjlERXZQNG1RaituTVROZjdhdkZEQnpPa1c3SktCdTR3TkxPUTBYME8wREpwbE02cE92TlZ2WllUOEhDUT09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.19/RemoteLink_0.1.19_x64-setup.exe"
     }
   }
 }
