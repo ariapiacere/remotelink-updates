@@ -1,11 +1,11 @@
 {
-  "version": "0.1.21",
-  "notes": "The mouse pointer no longer disappears after a session has been open for a long time: cursor images are kept for as long as the host refers to them, and a controlling window always shows a pointer.",
-  "pub_date": "2026-12-21T04:22:43Z",
+  "version": "0.1.22",
+  "notes": "When a window of a program that runs as administrator is in front on the host, the viewer now says which program is in the way instead of just not responding. New option for Windows hosts (Settings > Incoming > Administrator rights, off by default): run RemoteLink with administrator rights so such windows can be controlled too. RemoteLink started in the tray no longer takes the keyboard focus.",
+  "pub_date": "2026-12-22T10:52:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1hBVk94ZFJ6VFRlSldzT0l3UXNIRGp0SGZNNmdQRVo3V25FT0NhTEhUTUhBdktoOU9TYkNQbGVkTE9hQkVaRDlHVGZwd2NBZ0NUbU1IV05aZTJRZkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI2OTYyCWZpbGU6UmVtb3RlTGlua18wLjEuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMQpab0E3OHRrZExIdjJRdGNQL0NyakllTk9SUEZtY3VybXhlZ2xRbWkxb3ByQUpWVTlIRHR5R3lDOUVxenlId1dzUjVHL0pJWVE5UkpVdi9yNGNyeVRCUT09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.21/RemoteLink_0.1.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1NyMWMxOGhneVZvdlQrYU4zaC9yaEh4L3hrczZRbWVQSFRPRVRIYiswQWhDelMxeG80bFowOXZXVUpZcEY3cDdIY1Z0N1R5N21aN1RGSWtJNysvckFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM2NzY4CWZpbGU6UmVtb3RlTGlua18wLjEuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMgp1YVQ0a2o2cGwwbnh3VERleE5QY0JMYXFraS9FYjZ0V0JraWZqMjBKNTN1VGZSK2dEdVVvNmZmTFF0a1NaaWh4QmVQTS9xajhzTjFKSWV0enlIR2RBUT09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.22/RemoteLink_0.1.22_x64-setup.exe"
     }
   }
 }
