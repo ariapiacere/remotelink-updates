@@ -1,11 +1,11 @@
 {
-  "version": "0.1.23",
-  "notes": "Fixed: a file that was copied, changed and copied again under the same name still pasted as the old file on the other side. The second copy now sends the file as it is (the same for a folder with changed files in it). The fix is on the computer where the file is copied, so update that one.",
-  "pub_date": "2026-12-23T10:23:52Z",
+  "version": "0.1.24",
+  "notes": "Fixed: a red session bar could stay on the screen of the controlled computer after the session had ended, with a clock that kept running and buttons that did nothing, until RemoteLink was restarted. It happened when a session started or when two viewers connected at the same moment; the same fault could also leave a new session without the screen. There is now one bar while someone is connected, and it goes away when the last session ends. The fix is on the computer that is being controlled, so update that one; a bar that is already stuck disappears when the app restarts for the update.",
+  "pub_date": "2026-12-25T02:31:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS2JxelpNTEhkdDBTRXA2WHV4ZksyV09mKzZxMTIvd01FVFdIZGNtcTYrU3dvbDZ0ZnJDMUJTMjRVWjVHME1MNjI4Mk50NThtYUYwOW5sYmM0TkJZa3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIxNDMxCWZpbGU6UmVtb3RlTGlua18wLjEuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMwphb0NldEJGcTg3ZFUwVTJPekx6SndIMmNURXRCM1Y5dm1Qb0ZCUG5yaXBncjRIS09ycDhmZTh5Z010SjhNRzUrcEhZNmpoMTU4cEFaUXFqbjFqQTRBdz09Cg==",
-      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.23/RemoteLink_0.1.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2FUd2FQR0lKS1RZblludEhNTjBvYUtiUy9kNllBaFJucnhHUVMzT01mM0dhYk4rYTJqbmtRRkE3UnlxTmd5b04xaTFBUmxiV0t4bVRaaU43NDFaNW95SFZTY0pFNUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY1ODg1CWZpbGU6UmVtb3RlTGlua18wLjEuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yNApFQUVBUitra2xmaHpFTHA1WlB6MnIybm1NNllkSVR0WnY5eEphRUMxQlNJcUlCbHE2R2J5TTFaTnhSa1VVTmxJQ2pnQU1ZU25WOHBrejRpcklRQnBBUT09Cg==",
+      "url": "https://github.com/ariapiacere/remotelink-updates/releases/download/v0.1.24/RemoteLink_0.1.24_x64-setup.exe"
     }
   }
 }
